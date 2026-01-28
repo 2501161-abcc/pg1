@@ -1,0 +1,25 @@
+body {
+    background-color: #f0f8ff;
+}
+
+form{
+    background-color: #b0c4de;
+    margin-left: 20px;
+}
+
+
+#textArea{
+    width: 31%;
+    margin-left: 33%;
+}
+
+h1{
+    font-family:  'arial black',serif;
+    margin-left: 35%;
+    color: #008000;
+}
+
+li{
+    background-color: #6495ed;
+    box-shadow: 2px 2px 4px;
+}
